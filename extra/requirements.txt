@@ -1,0 +1,22 @@
+# 野生动物检测 · 运行环境
+# Python 3.10–3.12（开发环境为 3.11）
+
+# GPU（CUDA 12.8，适配 RTX 50 系；其他显卡按官方说明选对应 CUDA 版本）
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch>=2.7
+torchvision>=0.22
+
+# 检测框架
+ultralytics>=8.3
+
+# 数据处理与可视化
+opencv-python>=4.6
+numpy>=1.26
+Pillow>=10.0
+PyYAML>=6.0
+
+# 说明：
+# 1. 没有 NVIDIA 显卡时，把上面两行 torch 换成：
+#    torch --index-url https://download.pytorch.org/whl/cpu
+#    torchvision --index-url https://download.pytorch.org/whl/cpu
+# 2. 安装：pip install -r requirements.txt
